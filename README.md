@@ -15,17 +15,13 @@ I build games and the systems behind them — from gameplay architecture and reu
 
 ## Technologies
 
-`C#` `GDScript` `Godot` `.NET` `Roslyn` `Git`
+`C#` `GDScript` `Godot` `.NET` `C++`
 
 ## Open Source
 
 I publish tools and libraries for Godot and the wider C# ecosystem.
 
 [**Explore my repositories →**](https://github.com/AhmedGD1?tab=repositories)
-
-## GitHub
-
-![GitHub Stats Card](https://ghstats.dev/api/card?username=AhmedGD1)
 
 ---
 
